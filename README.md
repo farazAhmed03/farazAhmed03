@@ -11,8 +11,8 @@
   / / /\ \  \    Kernel: 6.8.0-aws-devops
  /_/ /  \ \_\    Role: Junior DevOps Engineer
  \ \/ /\ \/ /    Focus: AWS · Docker · Kubernetes · Terraform · CI/CD
-  \  /  \  /     Uptime: 99.98% (Multi-Tier High Availability)
-   \/    \/      Shell: zsh / bash
+  \  /  \  /     Shell: zsh / bash
+   \/    \/      
 ```
 
 [![Live Web Terminal](https://img.shields.io/badge/🖥️_Launch_Live_Web_Terminal-farazahmed03.github.io-22c55e?style=for-the-badge&logo=gnubash&logoColor=white)](https://farazahmed03.github.io)
