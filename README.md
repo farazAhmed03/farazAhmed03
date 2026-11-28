@@ -1,238 +1,145 @@
+# Muhammad Faraz &mdash; Junior DevOps Engineer
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ffff,50:7b2fff,100:ff2d87&height=220&section=header&text=Muhammad%20Faraz&fontSize=55&fontColor=ffffff&fontAlignY=36&desc=Cloud%20%26%20DevOps%20Engineer&descSize=18&descAlignY=56&animation=fadeIn" width="100%"/>
+```text
+       _   
+      / \        faraz@aws-devops-box
+     /   \       --------------------
+    / /\  \      OS: Ubuntu 24.04.1 LTS x86_64
+   / /  \  \     Host: AWS Cloud Infrastructure
+  / / /\ \  \    Kernel: 6.8.0-aws-devops
+ /_/ /  \ \_\    Role: Junior DevOps Engineer
+ \ \/ /\ \/ /    Focus: AWS · Docker · Kubernetes · Terraform · CI/CD
+  \  /  \  /     Uptime: 99.98% (Multi-Tier High Availability)
+   \/    \/      Shell: zsh / bash
+```
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2600&pause=700&color=00FFFF&center=true&vCenter=true&repeat=true&width=620&lines=☁️+Cloud+%26+DevOps+Engineer;🔧+AWS+Architecture+%7C+Terraform+IaC+%7C+Docker+%7C+K8s;📊+Prometheus+%7C+Grafana+%7C+CloudWatch+%7C+CI%2FCD;🖥️+VMware+ESXi+7%2F8+%7C+AWS+MGN+10TB%2B+Migration;🏢+Quantum+Ronics+(Ministry+of+Defence)+—+Islamabad;🎯+Targeting+AWS+Solutions+Architect+Associate+(SAA-C03))](https://git.io/typing-svg)
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=farazAhmed03&style=for-the-badge&color=00ffff&label=PROFILE+VIEWS)
+[![Live Web Terminal](https://img.shields.io/badge/🖥️_Launch_Live_Web_Terminal-farazahmed03.github.io-22c55e?style=for-the-badge&logo=gnubash&logoColor=white)](https://farazahmed03.github.io)
 &nbsp;
-![GitHub followers](https://img.shields.io/github/followers/farazAhmed03?style=for-the-badge&color=7b2fff&labelColor=0d0d0d&label=FOLLOWERS)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/muhammad-faraz-03042002f)
 &nbsp;
-![GitHub stars](https://img.shields.io/github/stars/farazAhmed03?style=for-the-badge&color=ff2d87&labelColor=0d0d0d&label=TOTAL+STARS)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faraz.csdev@gmail.com)
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
-
-```bash
-faraz@cloud-ops:~$ cat about.yaml
-```
+### `$ whoami`
 
 ```yaml
-name       : Muhammad Faraz
-role       : Cloud & DevOps Engineer | Infrastructure Operations
-company    : Quantum Ronics (Ministry of Defence)
-location   : Islamabad, Pakistan
-focus      : AWS · Kubernetes · Terraform · Docker · Linux · VMware ESXi
-education  : BS Computer Science — Kohat University of Science & Technology
-studying   : AWS Solutions Architect Associate (SAA-C03) 🎯
-email      : faraz.csdev@gmail.com
-github     : github.com/farazAhmed03
-portfolio  : farazahmed03.github.io
+Name: Muhammad Faraz
+Title: Junior DevOps Engineer
+Location: Islamabad, Pakistan / Remote
+Target: Junior DevOps Engineer / Cloud Infrastructure Engineer
+Education: BS in Computer Science — Kohat University of Science and Technology (2021 – 2025)
+Summary: >
+  Junior DevOps Engineer with hands-on AWS experience across EC2, VPC, ALB, 
+  Auto Scaling, ECS Fargate, ECR, S3, CloudFront and Route 53, plus Terraform, 
+  Docker, Kubernetes and GitHub Actions CI/CD. Migrated a 600GB+ VM to AWS in 
+  a pilot environment and built multi-tier AWS deployments.
 ```
 
 ---
 
-## ⚡ Production Highlights
+### `$ cat /etc/skills.conf`
 
-<div align="center">
+```ini
+[Cloud.AWS]
+Compute & Storage   = EC2, S3, ECS Fargate, ECR, RDS, CloudFront
+Networking & Edge   = VPC, Subnets, ALB, Target Groups, Route 53, Transit Gateway, NAT Gateway
+Security & Scale    = IAM (Least-Privilege), Auto Scaling Groups, Security Groups, ACM SSL
+Migration & Ops     = AWS MGN (Application Migration Service), CloudWatch
 
-| 🖥️ ESXi Hosts | 📦 Production VMs | ☁️ Migrated to AWS | 🟢 Uptime |
-|:---:|:---:|:---:|:---:|
-| **4** hosts managed | **20+** VMs daily | **10TB+** via MGN & VMDK | **99.9%** maintained |
+[Containers & Orchestration]
+Engines             = Docker, Docker Compose, Multi-Stage Builds, Non-Root Users
+Orchestration       = Kubernetes (Deployments, Services, Namespaces, Replicas)
 
-</div>
+[IaC & Automation]
+Infrastructure      = Terraform (Modules, S3 Remote State Locking, Hosted Zones)
+CI/CD & Quality     = GitHub Actions CI/CD, SonarQube, Trivy Vulnerability Scanner, Git
 
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-trophies.vercel.app/?username=farazAhmed03&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=7" alt="trophies" width="100%"/>
-
-</div>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats-fast.vercel.app/api?username=farazAhmed03&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github&bg_color=0d0d0d" height="175" alt="GitHub Stats"/>
-&nbsp;
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=farazAhmed03&layout=compact&theme=radical&hide_border=true&langs_count=8&bg_color=0d0d0d" height="175" alt="Top Languages"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=farazAhmed03&theme=radical&hide_border=true&date_format=j%20M%5B%20Y%5D&fire=ff2d87&ring=00ffff&currStreakLabel=00ffff&background=0d0d0d" width="460" alt="GitHub Streak"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://activity-graph.vercel.app/graph?username=farazAhmed03&theme=react-dark&hide_border=true&area=true&color=00ffff&line=7b2fff&point=ff2d87&bg_color=0d0d0d" width="96%" alt="Contribution Graph"/>
-
-</div>
+[Systems & Observability]
+Operating Systems   = Linux (Ubuntu, Rocky Linux), VMware ESXi, OpenVPN
+Monitoring          = Prometheus, Grafana, Node Exporter, CloudWatch
+Specialized         = NVIDIA A100 GPU Passthrough with CUDA on ESXi
+```
 
 ---
 
-## 🛠️ Tech Stack
+### `$ cd ~/experience && ls -la`
 
-### ☁️ Cloud & Infrastructure
+#### 💼 `synapse-business-devops.log` &nbsp; *(09/2026 – 11/2026)*
+**DevOps Engineer Intern** &mdash; *Synapse Business Private Limited*
+- Built CI/CD pipelines with **GitHub Actions** to lint, build and deploy containerized web apps to **AWS EC2 via SSH**, with manual rollback.
+- Created multi-stage **Dockerfiles** with non-root users and **docker-compose** configurations for consistent deployments.
+- Integrated **SonarQube** into CI workflows to detect bugs, code smells and secret leaks before deployment.
+- Provisioned AWS infrastructure with **Terraform** using native **S3 state locking**, and imported existing Route 53 hosted zones into state.
+- Configured **ALB and Auto Scaling Groups** for high availability, with SSL managed via **ACM and Certbot**.
+- Configured **Prometheus and Grafana** to monitor host resource utilization.
+- Used Git and GitHub for version control, with branches and pull requests.
 
-<div align="center">
+#### 💼 `quantum-ronics-mod.log` &nbsp; *(03/2026 – 09/2026)*
+**Junior Infrastructure Engineer** &mdash; *Quantum Ronics (Ministry of Defence Project)*
+- Migrated a **600GB+ VMware VM to AWS** using **AWS MGN**, covering replication and cutover in a pilot environment.
+- Administered **4 ESXi hosts and 20+ virtual machines**, with backup administration for additional hosts.
+- Configured **NVIDIA A100 GPU passthrough with CUDA** on ESXi to support AI workloads.
+- Implemented least-privilege, role-based access in ESXi, restricting users to VM power operations.
+- Configured company-wide **OpenVPN** remote access for secure connectivity.
+- Migrated 12-13 VMs (8TB+) between separate office networks using **vCenter Converter**.
+- Set up **Prometheus and Grafana** monitoring on live ESXi servers (12-13 users), flagging resource overload to the team.
 
-[![AWS](https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,linux,bash,git,github,githubactions,grafana,prometheus,ansible)](https://skillicons.dev)
-
-</div>
-
-<div align="center">
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![EC2](https://img.shields.io/badge/EC2-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)
-![ECS Fargate](https://img.shields.io/badge/ECS_Fargate-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)
-![ALB](https://img.shields.io/badge/ALB-FF9900?style=flat-square&logo=awselasticloadbalancing&logoColor=white)
-![Auto Scaling](https://img.shields.io/badge/Auto_Scaling_Group-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![S3](https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazon-s3&logoColor=white)
-![CloudFront](https://img.shields.io/badge/CloudFront-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)
-![Route 53](https://img.shields.io/badge/Route_53-8C4FFF?style=flat-square&logo=amazon-aws&logoColor=white)
-![ACM](https://img.shields.io/badge/ACM_SSL-009639?style=flat-square&logo=amazon-aws&logoColor=white)
-![MGN](https://img.shields.io/badge/AWS_MGN-00B4D8?style=flat-square&logo=amazon-aws&logoColor=white)
-![Transit Gateway](https://img.shields.io/badge/Transit_Gateway-8C4FFF?style=flat-square&logo=amazon-aws&logoColor=white)
-![WAF](https://img.shields.io/badge/AWS_WAF-DD344C?style=flat-square&logo=amazon-aws&logoColor=white)
-![KMS](https://img.shields.io/badge/KMS-DD344C?style=flat-square&logo=amazon-aws&logoColor=white)
-
-</div>
-
-### 🔧 Virtualization & Bare-Metal
-
-<div align="center">
-
-![VMware ESXi](https://img.shields.io/badge/VMware_ESXi_7%2F8-607078?style=flat-square&logo=vmware&logoColor=white)
-![vCenter 8](https://img.shields.io/badge/vCenter_8-607078?style=flat-square&logo=vmware&logoColor=white)
-![OpenStack](https://img.shields.io/badge/OpenStack-ED1944?style=flat-square&logo=openstack&logoColor=white)
-![NVIDIA A100](https://img.shields.io/badge/NVIDIA_A100_GPU-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![CUDA](https://img.shields.io/badge/CUDA_Passthrough-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![Dell PowerEdge](https://img.shields.io/badge/Dell_PowerEdge-007DB8?style=flat-square&logo=dell&logoColor=white)
-![H3C](https://img.shields.io/badge/H3C_Enterprise-E40046?style=flat-square&logoColor=white)
-![Hardware RAID](https://img.shields.io/badge/Hardware_RAID-555555?style=flat-square&logoColor=white)
-
-</div>
-
-### 🌐 Networking, Security & CI/CD
-
-<div align="center">
-
-![OpenVPN](https://img.shields.io/badge/OpenVPN-EA7E20?style=flat-square&logo=openvpn&logoColor=white)
-![VPC Peering](https://img.shields.io/badge/VPC_Peering-8C4FFF?style=flat-square&logo=amazon-aws&logoColor=white)
-![NACLs](https://img.shields.io/badge/NACLs-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)
-![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=flat-square&logo=windows&logoColor=white)
-![SonarCloud](https://img.shields.io/badge/SonarCloud-SAST_Security-4B9CD3?style=flat-square&logo=sonarcloud&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![CloudWatch](https://img.shields.io/badge/CloudWatch-FF4F8B?style=flat-square&logo=amazoncloudwatch&logoColor=white)
-
-</div>
+#### 💼 `infusible-coders-web.log` &nbsp; *(12/2023 – 03/2024)*
+**Web Developer Intern** &mdash; *Infusible Coders Pvt Ltd*
+- Built MongoDB, Express.js and Node.js backend systems; handled 30-40% of API integration on React and JavaScript frontend.
+- Developed and integrated third-party and internal APIs, including a Weather API and a complete blog system.
+- Implemented secure authentication and authorization (JWT, role-based access control, input sanitization).
+- Fixed database connectivity issues; set up consistent local environments with MongoDB inside Docker containers.
+- Used Git for collaborative development, joined code reviews and worked with a cross-functional team to ship features.
 
 ---
 
-## 💼 Experience
+### `$ ls -la ~/projects`
 
-### 🏢 Junior Cloud & Infrastructure Operations Engineer · Quantum Ronics (Ministry of Defence)
-**📍 Islamabad, Pakistan &nbsp;|&nbsp; 🗓️ March 2026 – Present**
-
-- 🖥️ Managed **4 VMware ESXi hosts** and **20+ production VMs** (provisioning, resource management, backups, and troubleshooting), maintaining **99.9% uptime**.
-- ☁️ Migrated **600GB+ production VMware workloads** to AWS using **Application Migration Service (MGN)** with minimal downtime.
-- 🔐 Performed secure cross-account encrypted AMI migrations and resolved complex **AWS KMS permission** policies.
-- 📦 Executed **10TB+** local data migrations and VM transfers across network servers using cloning, VMDK transfers, and offline backups.
-- 🤖 Configured **NVIDIA A100 GPU passthrough** with CUDA for enterprise AI/ML workloads.
-- 📊 Built real-time observability dashboards with **Prometheus + Grafana**; configured CloudWatch monitoring.
-- 🛡️ Deployed **OpenVPN** gateways and automated user provisioning with custom **Bash** scripts.
-- 🏗️ Installed and configured Linux & VMware ESXi on **Dell PowerEdge** and **H3C** bare-metal servers with hardware RAID from scratch.
-- 🗄️ Administered Windows Server environments, Active Directory (AD DS), credentials, and enterprise Group Policy Objects (GPOs).
-
-### 💻 Web Developer Intern · Infusible Coders Pvt Ltd
-**📍 Kohat, Pakistan &nbsp;|&nbsp; 🗓️ Dec 2023 – Mar 2024**
-
-- Developed full-stack web applications using the **MERN framework**, integrating production-ready REST APIs with token-based authentication and Role-Based Access Control (RBAC).
-- Containerized microservices using **Docker** for consistent development, testing, and deployment environments.
-- Collaborated with engineering teams using structured Git and GitHub workflows for version control and code reviews.
+| Project | Tech Stack | Highlights | Link |
+|:---|:---|:---|:---:|
+| **The Prompt Lab: 3-Tier AWS Deployment** | Docker · Terraform · GitHub Actions · ALB · Auto Scaling · Route 53 · Prometheus | Automated 3-tier AWS deployment with zero-downtime CI/CD, Route 53 alias record, ACM HTTPS, and Prometheus host monitoring. | [Live Demo](https://farazahmed03.github.io) |
+| **Legal Sphere: Lawyer Management System** | AWS ECS Fargate · ECR · Custom VPC · ALB · Auto Scaling · GitHub Actions | Dockerized MERN application on AWS ECS Fargate with custom VPC subnets, IAM roles, ALB load balancing, and GitHub Actions CI. | [GitHub Repo](https://github.com/farazAhmed03) |
+| **Mehr Community Society** | AWS S3 · CloudFront CDN · EC2 · ALB · ACM SSL | Decoupled cloud architecture: S3 + CloudFront frontend CDN, EC2 backend behind an ALB, custom domain with ACM SSL and HTTPS redirect. | [Live Demo](https://farazahmed03.github.io) |
+| **UCF - United Concrete Flooring Website** | Docker · MERN · Hostinger VPS · Nginx | MERN application containerized with Docker and hosted on Hostinger VPS, with continuous maintenance. | [Live Demo](https://farazahmed03.github.io) |
+| **AWS Hands-On Labs (10+ Labs)** | ECS Fargate · Transit Gateway · Multi-VPC · RDS · CloudWatch | Advanced labs: ECS Fargate 3-tier app in custom VPC, ALB, RDS, and Transit Gateway interconnecting 4 VPCs. | [GitHub Code](https://github.com/farazAhmed03) |
 
 ---
 
-## 🚀 Featured Projects
+### `$ cat /var/log/certifications.log`
 
-| Project | Stack | Key Highlights & Architecture |
-|---|---|---|
-| **⚡ [PromptVerse — Cloud Architecture](https://github.com/farazAhmed03/The-Prompt-Lab)** <br/> [![Live Demo](https://img.shields.io/badge/Live_Demo-devops--project--demo.study-00ffff?style=flat-square)](https://devops-project-demo.study) | MERN · AWS EC2 · Docker · Terraform · ALB · ASG · CloudWatch · Route 53 · ACM · Prometheus · Grafana | Production-grade auto-scaled cloud architecture on AWS. Protected 24/7 On-Demand main server + Spot instance fleet managing burst traffic ($0 cost at rest). Automated ALB HTTPS termination with ACM SSL, 1-min CloudWatch dynamic scaling, full CI/CD with GitHub Actions, SonarCloud SAST quality gate, and Prometheus/Grafana monitoring. |
-| **🏢 UCF — United Concrete Flooring** <br/> [![Live Client Project](https://img.shields.io/badge/Status-Live_Client_Project-brightgreen?style=flat-square)](https://github.com/farazAhmed03) | MERN Stack · REST APIs · Docker · Git · Hostinger | Spearheaded 80% of core development, taking full ownership of backend REST API architecture, database design, and auth workflows. Deployed containerized microservices via Docker with zero downtime maintenance. |
-| **🏛️ Mehr Community Society** <br/> [![Contract Project](https://img.shields.io/badge/Status-Contract_Project-blue?style=flat-square)](https://github.com/farazAhmed03) | AWS (EC2, S3, CloudFront, ALB, NAT) · Nginx · Node.js · MVC Monolith | Decoupled multi-tier cloud architecture on AWS routing frontend traffic via S3 + CloudFront and backend via Public ALB. Nginx and Node.js deployed in private subnets with NAT Gateways and isolated database. |
-| **⚖️ Legal Sphere — Lawyer Management System** <br/> [![Final Year Project](https://img.shields.io/badge/Status-Final_Year_Project-purple?style=flat-square)](https://github.com/farazAhmed03) | MERN · AWS ECS Fargate · ECR · GitHub Actions | Containerized microservices deployed on AWS ECS Fargate with custom VPC, IAM roles, Auto Scaling, ALB, secrets management, GitHub Actions CI/CD, and Prometheus & Grafana observability. |
-| **🏗️ Three-Tier AWS Architecture with Public & Private ALBs** | AWS · VPC · Public ALB · Private ALB · WAF · Docker · MongoDB | Enterprise 3-tier architecture (1 public + 3 private subnets) with Internet Gateway, NAT Gateway, Public ALB for web, Private ALB for backend APIs, MongoDB persistence, and AWS WAF security rules. |
-| **🔗 Multi-VPC Connectivity with Transit Gateway** | AWS Networking · Transit Gateway · VPC Peering · NACLs | Interconnected 4 VPCs using AWS Transit Gateway; validated secure routing, network isolation, security groups, and scalable cross-VPC communication. |
-| **⚙️ AWS Infrastructure Automation with Terraform** | Terraform · AWS · Modules · Dynamic AMIs · EIPs | Automated scalable AWS infrastructure provisioning using reusable Terraform modules, remote state management, dynamic AMI lookups, variable parameterization, and output mapping. |
-| **☸️ Kubernetes Full-Stack Deployment Lab** | Kubernetes · YAML · Deployments · Services · Namespaces | Multi-tier deployment on Kubernetes configuring 2 Deployment and 2 Service YAML manifests inside an isolated namespace. Maintained high availability with 2 active replicas per deployment. |
+- 📜 **DevOps and AWS Diploma** &mdash; *Cyber Wing Institute* (10/2026) &bull; Verified
+- 📜 **AWS Cloud Practitioner Essentials** &mdash; *Amazon Web Services / Coursera* (12/2025) &bull; Verified
+- 📜 **Red Hat Enterprise Linux Fundamentals** &mdash; *Red Hat / Coursera* (12/2025) &bull; Verified
+- 🎯 **AWS Certified Solutions Architect &mdash; Associate (SAA-C03)** &mdash; *Currently Preparing*
 
 ---
 
-## 📜 Certifications & Training
+### `$ docker ps --format "table {{.ID}}\t{{.Image}}\t{{.Status}}\t{{.Names}}"`
 
-<div align="center">
-
-![DevOps & AWS Diploma](https://img.shields.io/badge/🎓_DevOps_%26_AWS_Diploma-Cyber_Wing_Institute-00ffff?style=for-the-badge&logoColor=white)
-![KodeKloud](https://img.shields.io/badge/⚙️_DevOps_Mastery-KodeKloud-1565C0?style=for-the-badge&logo=linux&logoColor=white)
-![AWS CCP](https://img.shields.io/badge/☁️_AWS_Cloud_Practitioner_Essentials-Amazon_Web_Services-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Red Hat](https://img.shields.io/badge/🐧_RHEL_Fundamentals-Red_Hat-EE0000?style=for-the-badge&logo=red-hat&logoColor=white)
-
-<br/><br/>
-
-![SAA-C03](https://img.shields.io/badge/🎯_Targeting:_AWS_Certified_Solutions_Architect_Associate_(SAA--C03)-IN_PROGRESS-7b2fff?style=for-the-badge&logo=amazon-aws&logoColor=white)
-
-</div>
+```text
+CONTAINER ID   IMAGE                    STATUS         NAMES
+d7a31b409e12   faraz/prompt-lab:v2.4    Up 2 hours     prompt-lab-web
+89b5fc729c11   prom/prometheus:v2.50    Up 5 hours     prometheus-metrics
+4e81fa049b28   grafana/grafana:latest   Up 5 hours     grafana-dashboards
+```
 
 ---
 
-## 🎓 Education
+### `$ ./contact.sh`
 
-**BS in Computer Science** &nbsp;|&nbsp; Kohat University of Science and Technology &nbsp;|&nbsp; 2021 – 2025
-
----
-
-## 🐍 Contribution Activity
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/farazAhmed03/farazAhmed03/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/farazAhmed03/farazAhmed03/output/github-contribution-grid-snake.svg"/>
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/farazAhmed03/farazAhmed03/output/github-contribution-grid-snake-dark.svg"/>
-</picture>
-
-</div>
-
----
-
-## 📬 Connect
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/faraz.csdev@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faraz.csdev@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/muhammad-faraz-03042002f)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/farazAhmed03)
-[![Portfolio](https://img.shields.io/badge/Portfolio-00ffff?style=for-the-badge&logo=googlechrome&logoColor=black)](https://farazahmed03.github.io)
-[![WhatsApp](https://img.shields.io/badge/+92_344_9260254-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923449260254)
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2d87,50:7b2fff,100:00ffff&height=120&section=footer" width="100%"/>
+```bash
+#!/bin/bash
+echo "=== Connect with Muhammad Faraz ==="
+echo "Email:    faraz.csdev@gmail.com"
+echo "Phone:    +92 344 9260254"
+echo "WhatsApp: https://wa.me/923449260254"
+echo "LinkedIn: https://linkedin.com/in/muhammad-faraz-03042002f"
+echo "GitHub:   https://github.com/farazAhmed03"
+echo "Web:      https://farazahmed03.github.io"
+```

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Faraz | Junior DevOps Engineer - Terminal Portfolio</title>
+  <meta name="description" content="Portfolio of Muhammad Faraz - Junior DevOps Engineer specializing in AWS, Docker, Kubernetes, Terraform, and CI/CD." />
+  <meta name="keywords" content="Muhammad Faraz, DevOps Engineer, AWS, Docker, Kubernetes, Terraform, Linux, CI/CD" />
+  <meta name="author" content="Muhammad Faraz" />
+  
+  <!-- Favicon / Fonts -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐧</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-ubuntu">
+
+  <!-- Background Grid / Ambient Effect -->
+  <div class="ambient-glow"></div>
+  <div class="scanlines"></div>
+
+  <!-- Top System Status Bar -->
+  <header class="sys-bar">
+    <div class="sys-bar-left">
+      <span class="distro-badge">🐧 Ubuntu 24.04.1 LTS</span>
+      <span class="sep">|</span>
+      <span class="kernel-info"><span class="pulse-dot"></span> Kernel: 6.8.0-aws-devops</span>
+    </div>
+    <div class="sys-bar-center">
+      <span class="host-title">faraz@aws-devops-box:~</span>
+    </div>
+    <div class="sys-bar-right">
+      <span id="theme-selector-wrap">
+        <label for="theme-select">Theme:</label>
+        <select id="theme-select" aria-label="Select Terminal Theme">
+          <option value="theme-ubuntu">Ubuntu Dark</option>
+          <option value="theme-matrix">Matrix Green</option>
+          <option value="theme-cyberpunk">Cyberpunk Neon</option>
+          <option value="theme-dracula">Dracula</option>
+          <option value="theme-minimal">Monochrome</option>
+        </select>
+      </span>
+      <span class="sep">|</span>
+      <span id="clock" class="clock">00:00:00 UTC</span>
+    </div>
+  </header>
+
+  <!-- Quick Command Action Bar (For instant 1-click access without typing) -->
+  <nav class="quick-nav" aria-label="Quick Navigation">
+    <span class="quick-label">⚡ Quick Run:</span>
+    <button class="cmd-chip" data-cmd="help" title="List all commands">❓ help</button>
+    <button class="cmd-chip" data-cmd="whoami" title="About Faraz">👤 whoami</button>
+    <button class="cmd-chip" data-cmd="skills" title="View technical skills">⚡ skills</button>
+    <button class="cmd-chip" data-cmd="jobs" title="View work experience">💼 experience</button>
+    <button class="cmd-chip" data-cmd="projects" title="View cloud & DevOps projects">🚀 projects</button>
+    <button class="cmd-chip" data-cmd="certs" title="View certifications">📜 certs</button>
+    <button class="cmd-chip" data-cmd="docker ps" title="Simulated Docker containers">🐳 docker ps</button>
+    <button class="cmd-chip" data-cmd="kubectl get pods" title="Simulated K8s cluster">☸️ k8s pods</button>
+    <button class="cmd-chip" data-cmd="terraform plan" title="Simulated Terraform Plan">🏗️ tf plan</button>
+    <button class="cmd-chip" data-cmd="contact" title="Get in touch">✉️ contact</button>
+    <button class="cmd-chip" data-cmd="curl resume" title="Download Resume">📥 resume</button>
+    <button class="cmd-chip cmd-clear" data-cmd="clear" title="Clear Terminal screen">🧹 clear</button>
+  </nav>
+
+  <!-- Main Terminal Window -->
+  <main class="terminal-container">
+    <div class="terminal-window">
+      <!-- Terminal Header / Titlebar -->
+      <div class="terminal-header">
+        <div class="window-controls">
+          <span class="btn-dot btn-close" title="Close"></span>
+          <span class="btn-dot btn-minimize" title="Minimize"></span>
+          <span class="btn-dot btn-maximize" title="Maximize"></span>
+        </div>
+        <div class="window-title">
+          <span class="term-icon">📟</span> bash &mdash; faraz@aws-devops: <span class="current-pwd">~</span> (x86_64)
+        </div>
+        <div class="window-actions">
+          <button id="btn-copy-term" class="icon-btn" title="Copy Terminal Output">📋 Copy</button>
+          <button id="btn-fullscreen" class="icon-btn" title="Toggle Fullscreen">⛶ Fullscreen</button>
+        </div>
+      </div>
+
+      <!-- Terminal Body / Interactive Console -->
+      <div class="terminal-body" id="terminal-body">
+        <div id="output-area"></div>
+
+        <!-- Active Command Input Line -->
+        <div class="input-line">
+          <span class="prompt-user">faraz@aws-devops</span><span class="prompt-colon">:</span><span class="prompt-path current-pwd">~</span><span class="prompt-symbol">$</span>
+          <div class="input-wrapper">
+            <input 
+              type="text" 
+              id="cli-input" 
+              autocomplete="off" 
+              autocorrect="off" 
+              autocapitalize="off" 
+              spellcheck="false" 
+              aria-label="Terminal command input"
+              autofocus 
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- Terminal Bottom Helper Bar -->
+      <footer class="terminal-footer">
+        <div class="footer-tip">
+          <span class="key-badge">TAB</span> Autocomplete &nbsp;|&nbsp; 
+          <span class="key-badge">↑</span><span class="key-badge">↓</span> History &nbsp;|&nbsp;
+          Type <span class="cmd-hint">help</span> or click buttons above &nbsp;|&nbsp;
+          Supports <span class="cmd-hint">cd jobs</span>, <span class="cmd-hint">cat &lt;file&gt;</span>, <span class="cmd-hint">ls</span>
+        </div>
+        <div class="footer-status">
+          <span class="status-indicator"></span> Ready
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <script src="terminal.js"></script>
+</body>
+</html>
